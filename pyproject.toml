@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exacttile-lab"
+version = "0.1.0"
+description = "Exact small-scale simulation of tiling probabilities for prime-power and two-prime-power cardinalities (arXiv:2612.28014)"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["exacttile_lab"]
